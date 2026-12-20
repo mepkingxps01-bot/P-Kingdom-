@@ -77,6 +77,21 @@ const topics = [
     icon: "🧠",
     xpTarget: 150,
   },
+  {
+    id: "strabismus",
+    name: "Pediatric Ophthalmology & Strabismus",
+    description: "Strabismus, binocular vision & pediatric eye disease",
+    books: 5,
+    xp: 0,
+    level: 1,
+    gradient: "from-lime-950 to-slate-900",
+    accent: "text-lime-300",
+    border: "border-lime-800/40",
+    badge: "bg-lime-900/50 text-lime-300",
+    bar: "bg-lime-500/60",
+    icon: "👀",
+    xpTarget: 150,
+  },
 ];
 
 export default function Home() {
