@@ -4,6 +4,8 @@
 // `image` (optional) is a path under /public (e.g. "/uveitis/toxo-headlight.jpg")
 // shown with the card; `imageAlt` is its description. On recall cards the image
 // sits with the answer (reveal); on MCQ cards it sits under the question stem.
+import { STRABISMUS_RECALL, STRABISMUS_MCQS } from "./content-strabismus";
+
 export type RecallQ = { id: number; question: string; answer: string; image?: string; imageAlt?: string };
 export type MCQ = {
   id: number;
@@ -3673,6 +3675,7 @@ export const RECALL: Record<string, RecallQ[]> = {
   "basic-science/bcsc-fundamentals/part7": BASIC_OPTICS_RECALL,
   "basic-science/bcsc-fundamentals/part8": BASIC_OSURF_RECALL,
   "basic-science/bcsc-fundamentals/part9": BASIC_GENETICS_RECALL,
+  ...STRABISMUS_RECALL,
 };
 
 export const MCQS: Record<string, MCQ[]> = {
@@ -3740,6 +3743,7 @@ export const MCQS: Record<string, MCQ[]> = {
   "basic-science/bcsc-fundamentals/part7": BASIC_OPTICS_MCQ,
   "basic-science/bcsc-fundamentals/part8": BASIC_OSURF_MCQ,
   "basic-science/bcsc-fundamentals/part9": BASIC_GENETICS_MCQ,
+  ...STRABISMUS_MCQS,
 };
 
 export function getRecall(topicId: string, bookId: string, partId: string): RecallQ[] {
